@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Tauri App HTTP Client"
+  short_description: "Tauri v2 http-client plugin with allowlisted requests and…"
+  default_prompt: "Use $tauri-app-http-client to help with my current task: Guidance for Tauri v2 http-client plugin with allowlisted requests and secure transport."

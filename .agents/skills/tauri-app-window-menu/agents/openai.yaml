@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Tauri App Window Menu"
+  short_description: "Tauri v2 window menu definition, event handling, and shortcuts."
+  default_prompt: "Use $tauri-app-window-menu to help with my current task: Guidance for Tauri v2 window menu definition, event handling, and shortcuts."

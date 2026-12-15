@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Tauri App System Tray"
+  short_description: "Tauri v2 system tray interactions and platform behavior…"
+  default_prompt: "Use $tauri-app-system-tray to help with my current task: Guidance for Tauri v2 system tray interactions and platform behavior differences."

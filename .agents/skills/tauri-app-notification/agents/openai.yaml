@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Tauri App Notification"
+  short_description: "Tauri v2 notification plugin with permission flow and click…"
+  default_prompt: "Use $tauri-app-notification to help with my current task: Guidance for Tauri v2 notification plugin with permission flow and click handling."

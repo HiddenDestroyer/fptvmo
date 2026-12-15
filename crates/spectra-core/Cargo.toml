@@ -1,0 +1,34 @@
+[package]
+name = "spectra-core"
+description = "Spectra's domain core: Broker Adapters, ledger, Holdings, persistence. Tauri-free."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+# A minimal second Broker Adapter, for the core's own integration tests only
+# (enabled by the dev-dependency on this crate below). Never ship it. Cargo
+# unifies features within a workspace build, so other members' test builds
+# compile it in too; it stays inert until `test_broker::register()` is called,
+# which only `tests/common` does.
+test-broker = []
+
+[dependencies]
+chrono.workspace = true
+csv.workspace = true
+log.workspace = true
+regex.workspace = true
+rusqlite.workspace = true
+rust_decimal.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+ureq.workspace = true
+
+[dev-dependencies]
+spectra-core = { path = ".", features = ["test-broker"] }
+rusqlite.workspace = true
+tempfile.workspace = true
+toml.workspace = true

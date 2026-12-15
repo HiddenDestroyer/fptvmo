@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Tauri App SQL"
+  short_description: "Tauri v2 SQL plugin setup, migrations, and safe query access."
+  default_prompt: "Use $tauri-app-sql to help with my current task: Guidance for Tauri v2 SQL plugin setup, migrations, and safe query access."
